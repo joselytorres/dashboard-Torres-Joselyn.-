@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
  
 # ================= CONFIGURACIÓN: cambia SOLO esta parte =================
-ARCHIVO     = '/datos_limpios.csv'
+ARCHIVO     = 'datos_limpios.csv'
 TITULO      = 'Dashboard de Propinas'
 DESCRIPCION = 'Análisis interactivo de cuentas y propinas de clientes en el restaurante.'
 AUTOR       = 'Joselyn Torres Carvallo'
